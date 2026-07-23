@@ -70,10 +70,33 @@
   <main class="main">
 
     <section id="hero" class="hero section light-background">
-      <img src="assets/img/main1.JPG" alt="Children learning in a bright classroom" data-aos="fade-in">
+      <div class="hero-slider swiper init-swiper" aria-label="AMDEC Montessori school highlights">
+        <script type="application/json" class="swiper-config">
+          {
+            "loop": true,
+            "speed": 900,
+            "autoplay": {
+              "delay": 3000,
+              "disableOnInteraction": false,
+              "pauseOnMouseEnter": true
+            },
+            "navigation": {
+              "nextEl": ".hero-slider .swiper-button-next",
+              "prevEl": ".hero-slider .swiper-button-prev"
+            }
+          }
+        </script>
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="assets/img/main1.JPG" alt="Children learning in a bright classroom"></div>
+          <div class="swiper-slide"><img src="assets/img/jh2.JPG" alt="AMDEC Montessori students taking part in school activities"></div>
+          <div class="swiper-slide"><img src="assets/img/main5.JPG" alt="Students learning and growing at AMDEC Montessori"></div>
+        </div>
+        <div class="swiper-button-prev" aria-label="Previous image"></div>
+        <div class="swiper-button-next" aria-label="Next image"></div>
+      </div>
       <div class="container">
         <h1 data-aos="fade-up" data-aos-delay="100">AMERICAN DREAM EDUCATIONAL COMPLEX</h1>
-        <p data-aos="fade-up" data-aos-delay="200"><strong>BOLDLY SHAPING LEARNERS AT AMDEC MONTESSORI — CENTER FOR EXCELLENCE IN BOMSO, KNUST.</strong></p>
+        <p data-aos="fade-up" data-aos-delay="200"><strong>AT AMDEC MONTESSORI, CENTRE FOR EXCELLENCE, WE PROVIDE HOLISTIC, CHILD-CENTRED EDUCATION THAT COMBINES MONTESSORI PEDAGOGY, STEM DISCOVERY, NURTURING CARE AND STRONG VALUES TO RAISE CURIOUS, CONFIDENT AND CAPABLE LEARNERS.</strong></p>
         <div class="d-flex mt-4" data-aos="fade-up" data-aos-delay="300">
           <a href="admissions.html" class="btn-get-started">Join Class</a>
           <a href="about.html" class="btn-getstarted ms-3">Learn More</a>
@@ -124,7 +147,7 @@
           </div>
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span>
+              <span data-purecounter-start="0" data-purecounter-end="08" data-purecounter-duration="1" class="purecounter"></span>
               <p>Years of Service</p>
             </div>
           </div>
